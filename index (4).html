@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GU Track</title>
+<link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><button id="menu" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menu">☰</button><b>GU Track</b>
+<span id="ptsel"></span><select id="role" onchange="setRole(this.value)"></select><button onclick="setLang(st.lang=='id'?'en':'id')" id="lg"></button><button onclick="bell()" aria-label="Notif">🔔</button></header>
+<nav id="nav"></nav><div id="bg" onclick="document.querySelector('nav').classList.remove('open')"></div>
+<main id="app"></main><div class="bar" id="bar"></div>
+<script src="script.js"></script></body></html>
